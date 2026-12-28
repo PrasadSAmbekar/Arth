@@ -31,7 +31,7 @@ settings = get_settings()
 _INGESTION_LOCK = threading.Lock()
 
 app = FastAPI(
-    title="Arth API",
+    title="Arth",
     version="2.0.0",
     description=(
         "Arth multilingual document intelligence API powered by "
