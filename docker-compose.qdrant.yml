@@ -1,0 +1,13 @@
+# Optional production-like Qdrant server. The default local development setup
+# uses Qdrant's embedded persistent mode and does not need Docker.
+services:
+  qdrant:
+    image: qdrant/qdrant:latest
+    expose:
+      - "6333"
+      - "6334"
+    volumes:
+      - qdrant_storage:/qdrant/storage
+    restart: unless-stopped
+volumes:
+  qdrant_storage:

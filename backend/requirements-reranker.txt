@@ -1,0 +1,2 @@
+# Optional: installs a separate cross-encoder model runtime; not needed for default operation.
+sentence-transformers>=3.0,<6.0

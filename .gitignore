@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+
+# Application data and model caches
+backend/data/
+backend/.cache/
+*.sqlite
+*.db
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Evaluation outputs are generated per run
+backend/evaluation/results*.json
+
+/data/

@@ -1,0 +1,1 @@
+{"id":"question-001","document_name":"doc_001.pdf","question":"What is the invoice total?","answers":["125.00","125"],"category":"table_and_financial","answerable":true,"pages":[{"page_number":1,"image_path":"images/doc_001_page_1.png"},{"page_number":2,"image_path":"images/doc_001_page_2.png"}],"relevant_pages":[2]}
